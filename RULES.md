@@ -43,6 +43,8 @@ If a topic is missed, it is added later in the right folder.
    - a level (easy, medium, hard)
    - the answer
    - the worked solution
+6. Every question is our own. We may read old papers to learn the type and level,
+   but our question has its own numbers, names and story. Changing a few words is still copying.
 
 ## Order of work
 
