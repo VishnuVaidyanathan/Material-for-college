@@ -79,12 +79,11 @@ Each topic is a folder. Each subtopic is one file.
 
 ### 11. Time and work
 
-1. Basics of work and time
-2. Efficiency
-3. Men and days (chain rule)
-4. Work and wages
-5. Leaving and joining
-6. Alternate days
+1. Basics (one day's work, the LCM method, working together)
+2. Efficiency (A is twice as fast as B; men, women and children)
+3. Chain rule (men, days, hours and work)
+4. Leaving, joining and alternate days
+5. Work and wages
 
 ### 12. Pipes and cisterns
 
