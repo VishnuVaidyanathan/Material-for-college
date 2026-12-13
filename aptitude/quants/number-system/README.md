@@ -9,7 +9,7 @@ The rest of the questions are for self-practice.
 | 2 | Speed maths | `02-speed-maths.md` (done) |
 | 3 | BODMAS, simplification and approximation | `03-bodmas-simplification-approximation.md` (done) |
 | 4 | Divisibility rules | `04-divisibility-rules.md` (done) |
-| 5 | Factors and multiples | to do |
+| 5 | Factors and multiples | `05-factors-and-multiples.md` (done) |
 | 6 | HCF and LCM | to do |
 | 7 | Fractions and decimals | to do |
 | 8 | Remainders | to do |
