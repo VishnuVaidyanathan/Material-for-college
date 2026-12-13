@@ -6,7 +6,7 @@ The rest of the questions are for self-practice.
 | No. | Subtopic | File |
 |---|---|---|
 | 1 | Types of numbers | `01-types-of-numbers.md` (done) |
-| 2 | Speed maths | to do |
+| 2 | Speed maths | `02-speed-maths.md` (done) |
 | 3 | BODMAS, simplification and approximation | to do |
 | 4 | Divisibility rules | to do |
 | 5 | Factors and multiples | to do |
