@@ -9,4 +9,4 @@ The rest of the questions are for self-practice.
 | 2 | Triangles and other four-sided shapes (parallelogram, rhombus, trapezium) | `02-triangles-and-four-sided-shapes.md` (done) |
 | 3 | Circles | `03-circles.md` (done) |
 | 4 | Cube, cuboid and cylinder | `04-cube-cuboid-and-cylinder.md` (done) |
-| 5 | Cone, sphere and hemisphere (with melting and recasting) | to do |
+| 5 | Cone, sphere and hemisphere (with melting and recasting) | `05-cone-sphere-and-hemisphere.md` (done) |
