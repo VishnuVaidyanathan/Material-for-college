@@ -14,6 +14,6 @@ The rest of the questions are for self-practice.
 | 7 | Fractions and decimals | `07-fractions-and-decimals.md` (done) |
 | 8 | Remainders | `08-remainders.md` (done) |
 | 9 | Unit digit | `09-unit-digit.md` (done) |
-| 10 | Factorials and zeros at the end | to do |
+| 10 | Factorials and zeros at the end | `10-factorials-and-zeros.md` (done) |
 | 11 | Sum of series | to do |
 | 12 | Problems on numbers | to do |
