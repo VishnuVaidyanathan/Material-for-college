@@ -52,11 +52,10 @@ Each topic is a folder. Each subtopic is one file.
 
 ### 6. Ratio and proportion
 
-1. Ratio basics
-2. Proportion (mean, third and fourth proportional)
-3. Combining ratios
-4. Direct and inverse variation
-5. Coins, income and expense problems
+1. Ratio basics (simplifying, comparing, dividing a quantity in a ratio)
+2. Joining ratios (A : B and B : C, three or more people)
+3. Changing ratios (adding or removing the same number, income and expenditure, coins)
+4. Proportion and variation (short)
 
 ### 7. Partnership
 
