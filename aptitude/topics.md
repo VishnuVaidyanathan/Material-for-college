@@ -30,12 +30,11 @@ Each topic is a folder. Each subtopic is one file.
 
 ### 3. Percentages
 
-1. Basics and the fraction to percent table
-2. Percentage increase and decrease
-3. Successive changes
-4. Population and depreciation
-5. Marks, income and expenditure
-6. Elections and votes
+1. Basics (percent, fraction and decimal; percentage of a quantity; "x is what percent of y")
+2. Increase and decrease (including "A is 25% more than B")
+3. Successive changes (including population and depreciation)
+4. Price and consumption
+5. Word problems (income and savings, marks, elections)
 
 ### 4. Profit and loss
 
