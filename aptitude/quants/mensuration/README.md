@@ -1,0 +1,12 @@
+# Mensuration
+
+Class teaches the theory, the rules and a few questions.
+The rest of the questions are for self-practice.
+
+| No. | Subtopic | File |
+|---|---|---|
+| 1 | Rectangles and squares (with paths, walls, fencing and tiles) | `01-rectangles-and-squares.md` (done) |
+| 2 | Triangles and other four-sided shapes (parallelogram, rhombus, trapezium) | to do |
+| 3 | Circles | to do |
+| 4 | Cube, cuboid and cylinder | to do |
+| 5 | Cone, sphere and hemisphere (with melting and recasting) | to do |

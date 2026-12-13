@@ -108,15 +108,11 @@ Each topic is a folder. Each subtopic is one file.
 
 ### 15. Mensuration
 
-1. Triangles
-2. Squares and rectangles
+1. Rectangles and squares (with paths, walls, fencing and tiles)
+2. Triangles and other four-sided shapes (parallelogram, rhombus, trapezium)
 3. Circles
-4. Parallelogram, rhombus and trapezium
-5. Paths, walls and fencing
-6. Cube and cuboid
-7. Cylinder
-8. Cone
-9. Sphere and hemisphere
+4. Cube, cuboid and cylinder
+5. Cone, sphere and hemisphere (with melting and recasting)
 
 ### 16. Algebra and equations
 
