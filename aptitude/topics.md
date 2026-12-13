@@ -120,11 +120,9 @@ Each topic is a folder. Each subtopic is one file.
 
 ### 16. Algebra and equations
 
-1. Linear equations in one variable
-2. Simultaneous equations
-3. Quadratic equations
-4. Identities
-5. Inequalities
+1. Linear equations (one unknown, two unknowns, word problems)
+2. Quadratic equations
+3. Identities and inequalities
 
 ### 17. Progressions
 
