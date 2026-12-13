@@ -2,18 +2,10 @@
 
 Question code: NS1
 
-## Class plan
-
-Class time: 20 minutes.
-
-| Part | Time |
-|---|---|
-| Theory and rules | 8 minutes |
-| Solved examples 2, 5 and 6 | 6 minutes |
-| Class questions (4) | 6 minutes |
+## Class and practice
 
 Questions marked **Class** are solved in class. Questions marked **Practice** are for the student to do alone.
-The other solved examples are for self-study.
+Solved examples 2, 5 and 6 are done in class. The others are for self-study.
 
 ## 1. Theory
 

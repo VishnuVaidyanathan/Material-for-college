@@ -51,9 +51,8 @@ If a topic or subtopic is missed, it is added later in the right place.
    - a level (easy, medium, hard)
    - the answer
    - the worked solution
-8. Every file has a class plan at the top: the class time, and how it is split.
-   Each question is marked **Class** (solved in class) or **Practice** (done alone by the student).
-   The class time of all subtopics adds up to the time given for the topic.
+8. Each question is marked **Class** (solved in class) or **Practice** (done alone by the student).
+   No class timings are written in the files.
 9. Every question is our own. We may read old papers to learn the type and level,
    but our question has its own numbers, names and story. Changing a few words is still copying.
 
