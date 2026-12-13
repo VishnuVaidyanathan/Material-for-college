@@ -135,10 +135,7 @@ Each topic is a folder. Each subtopic is one file.
 
 ### 18. Logarithms
 
-1. Meaning of a logarithm
-2. Laws of logarithms
-3. Change of base
-4. Solving log equations
+1. Logarithms (meaning, laws, change of base, log equations, number of digits)
 
 ### 19. Data interpretation
 
