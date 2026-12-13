@@ -129,9 +129,7 @@ Each topic is a folder. Each subtopic is one file.
 ### 17. Progressions
 
 1. Arithmetic progression
-2. Geometric progression
-3. Harmonic progression
-4. Special series
+2. Geometric and harmonic progressions (with the three means)
 
 ### 18. Logarithms
 
