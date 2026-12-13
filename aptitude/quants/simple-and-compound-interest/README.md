@@ -8,6 +8,6 @@ Learn Percentages before this topic.
 | No. | Subtopic | File |
 |---|---|---|
 | 1 | Simple interest | `01-simple-interest.md` (done) |
-| 2 | Compound interest (yearly, half-yearly and quarterly) | to do |
+| 2 | Compound interest (yearly, half-yearly and quarterly) | `02-compound-interest.md` (done) |
 | 3 | Difference between compound and simple interest | to do |
 | 4 | Instalments | to do |
