@@ -8,4 +8,4 @@ Learn Ratio and proportion before this topic.
 | No. | Subtopic | File |
 |---|---|---|
 | 1 | Basics (same time and different times) | `01-basics.md` (done) |
-| 2 | Special cases (joining late, leaving early, changing capital, working partner) | to do |
+| 2 | Special cases (joining late, leaving early, changing capital, working partner) | `02-special-cases.md` (done) |
