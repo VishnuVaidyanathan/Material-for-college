@@ -8,4 +8,4 @@ Sums of special series (first n natural numbers, squares, cubes, odd and even nu
 | No. | Subtopic | File |
 |---|---|---|
 | 1 | Arithmetic progression | `01-arithmetic-progression.md` (done) |
-| 2 | Geometric and harmonic progressions (with the three means) | to do |
+| 2 | Geometric and harmonic progressions (with the three means) | `02-geometric-and-harmonic-progressions.md` (done) |
