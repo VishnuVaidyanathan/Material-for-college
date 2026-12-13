@@ -7,7 +7,7 @@ The rest of the questions are for self-practice.
 |---|---|---|
 | 1 | Types of numbers | `01-types-of-numbers.md` (done) |
 | 2 | Speed maths | `02-speed-maths.md` (done) |
-| 3 | BODMAS, simplification and approximation | to do |
+| 3 | BODMAS, simplification and approximation | `03-bodmas-simplification-approximation.md` (done) |
 | 4 | Divisibility rules | to do |
 | 5 | Factors and multiples | to do |
 | 6 | HCF and LCM | to do |
