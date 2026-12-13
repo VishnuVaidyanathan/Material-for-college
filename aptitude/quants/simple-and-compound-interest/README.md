@@ -9,5 +9,5 @@ Learn Percentages before this topic.
 |---|---|---|
 | 1 | Simple interest | `01-simple-interest.md` (done) |
 | 2 | Compound interest (yearly, half-yearly and quarterly) | `02-compound-interest.md` (done) |
-| 3 | Difference between compound and simple interest | to do |
+| 3 | Difference between compound and simple interest | `03-difference-between-ci-and-si.md` (done) |
 | 4 | Instalments | to do |
