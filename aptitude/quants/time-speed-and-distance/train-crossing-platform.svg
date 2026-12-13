@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 254" width="560" height="254" font-family="Arial, Helvetica, sans-serif">
+<rect width="560" height="254" fill="#ffffff"/>
+<text x="280" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">A train crossing a platform</text><rect x="200" y="176" width="170" height="16" fill="#fff7e0" stroke="#b7791f" stroke-width="2"/><text x="285" y="189" text-anchor="middle" font-size="12" fill="#444">Platform</text><line x1="200" y1="44" x2="200" y2="176" stroke="#555" stroke-width="2" stroke-dasharray="6 4"/><line x1="370" y1="44" x2="370" y2="176" stroke="#555" stroke-width="2" stroke-dasharray="6 4"/><text x="20" y="72" font-size="13" fill="#444">Start</text><rect x="70" y="54" width="130" height="30" rx="6" fill="#e8f1fb" stroke="#2b6cb0" stroke-width="2"/>
+<polygon points="186,60 196,69.0 186,78" fill="#2b6cb0"/>
+<text x="129.0" y="74.0" text-anchor="middle" font-size="13" fill="#1a1a1a">Train</text><text x="20" y="142" font-size="13" fill="#444">End</text><rect x="370" y="124" width="130" height="30" rx="6" fill="#e8f1fb" stroke="#2b6cb0" stroke-width="2"/>
+<polygon points="486,130 496,139.0 486,148" fill="#2b6cb0"/>
+<text x="429.0" y="144.0" text-anchor="middle" font-size="13" fill="#1a1a1a">Train</text><line x1="200" y1="222" x2="500" y2="222" stroke="#b7791f" stroke-width="2"/>
+<polygon points="200,222 209,217 209,227" fill="#b7791f"/>
+<polygon points="500,222 491,217 491,227" fill="#b7791f"/>
+<line x1="200" y1="213" x2="200" y2="231" stroke="#b7791f" stroke-width="2"/>
+<line x1="500" y1="213" x2="500" y2="231" stroke="#b7791f" stroke-width="2"/>
+<text x="350.0" y="242" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a1a1a">Distance covered = train + platform</text>
+</svg>
