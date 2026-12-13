@@ -6,7 +6,7 @@ The rest of the questions are for self-practice.
 | No. | Subtopic | File |
 |---|---|---|
 | 1 | Basics (one day's work, the LCM method, working together) | `01-basics.md` (done) |
-| 2 | Efficiency (A is twice as fast as B; men, women and children) | to do |
+| 2 | Efficiency (A is twice as fast as B; men, women and children) | `02-efficiency.md` (done) |
 | 3 | Chain rule (men, days, hours and work) | to do |
 | 4 | Leaving, joining and alternate days | to do |
 | 5 | Work and wages | to do |
