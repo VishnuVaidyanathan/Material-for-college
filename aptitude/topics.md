@@ -23,10 +23,8 @@ Each topic is a folder. Each subtopic is one file.
 
 ### 2. Surds and indices
 
-1. Laws of indices
-2. Surds and rationalising
-3. Comparing surds
-4. Equations with powers
+1. Indices (laws, fraction and negative powers, equations with powers, comparing powers)
+2. Surds (simplifying, rationalising, comparing surds)
 
 ### 3. Percentages
 
