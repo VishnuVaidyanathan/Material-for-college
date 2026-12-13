@@ -2,6 +2,19 @@
 
 Question code: NS1
 
+## Class plan
+
+Class time: 20 minutes.
+
+| Part | Time |
+|---|---|
+| Theory and rules | 8 minutes |
+| Solved examples 2, 5 and 6 | 6 minutes |
+| Class questions (4) | 6 minutes |
+
+Questions marked **Class** are solved in class. Questions marked **Practice** are for the student to do alone.
+The other solved examples are for self-study.
+
 ## 1. Theory
 
 Before any sum, you must know what kind of number you are looking at.
@@ -117,30 +130,30 @@ Answer: Odd
 
 ## 4. Practice questions
 
-| No. | Level | Question |
-|---|---|---|
-| NS1-01 | Easy | Which is the smallest prime number? |
-| NS1-02 | Easy | How many prime numbers are there between 1 and 20? |
-| NS1-03 | Easy | What is the face value of 6 in 86,451? |
-| NS1-04 | Easy | What is the place value of 8 in 384,209? |
-| NS1-05 | Easy | Which one of these is irrational: 0.75, √16, √7, 22/7? |
-| NS1-06 | Easy | Is 0 a natural number? |
-| NS1-07 | Easy | Find the sum of the first five prime numbers. |
-| NS1-08 | Medium | Is 221 a prime number? |
-| NS1-09 | Medium | Is 157 a prime number? |
-| NS1-10 | Medium | Find the difference between the place value and the face value of 9 in 29,304. |
-| NS1-11 | Medium | Find the difference between the place values of the two 4s in 64,843. |
-| NS1-12 | Medium | How many prime numbers are there between 50 and 80? |
-| NS1-13 | Medium | The sum of three consecutive odd numbers is 147. Find the largest of them. |
-| NS1-14 | Medium | Which pair is co-prime: (14, 21), (15, 28), (18, 27), (22, 33)? |
-| NS1-15 | Medium | The product of two odd numbers is added to an even number. Is the result even or odd? |
-| NS1-16 | Hard | How many prime numbers are there between 1 and 100? |
-| NS1-17 | Hard | Is 437 a prime number? |
-| NS1-18 | Hard | Find the sum of all prime numbers between 30 and 50. |
-| NS1-19 | Hard | The sum of five consecutive even numbers is 340. Find the smallest of them. |
-| NS1-20 | Hard | Using the digits 4, 0 and 7 once each, form the largest and the smallest 3-digit numbers. Find their difference. |
-| NS1-21 | Hard | How many pairs of twin primes are there below 50? |
-| NS1-22 | Hard | If n is an odd number, is n² + n even or odd? |
+| No. | Level | Use | Question |
+|---|---|---|---|
+| NS1-01 | Easy | Practice | Which is the smallest prime number? |
+| NS1-02 | Easy | Practice | How many prime numbers are there between 1 and 20? |
+| NS1-03 | Easy | Practice | What is the face value of 6 in 86,451? |
+| NS1-04 | Easy | Practice | What is the place value of 8 in 384,209? |
+| NS1-05 | Easy | Class | Which one of these is irrational: 0.75, √16, √7, 22/7? |
+| NS1-06 | Easy | Practice | Is 0 a natural number? |
+| NS1-07 | Easy | Practice | Find the sum of the first five prime numbers. |
+| NS1-08 | Medium | Class | Is 221 a prime number? |
+| NS1-09 | Medium | Practice | Is 157 a prime number? |
+| NS1-10 | Medium | Class | Find the difference between the place value and the face value of 9 in 29,304. |
+| NS1-11 | Medium | Practice | Find the difference between the place values of the two 4s in 64,843. |
+| NS1-12 | Medium | Practice | How many prime numbers are there between 50 and 80? |
+| NS1-13 | Medium | Class | The sum of three consecutive odd numbers is 147. Find the largest of them. |
+| NS1-14 | Medium | Practice | Which pair is co-prime: (14, 21), (15, 28), (18, 27), (22, 33)? |
+| NS1-15 | Medium | Practice | The product of two odd numbers is added to an even number. Is the result even or odd? |
+| NS1-16 | Hard | Practice | How many prime numbers are there between 1 and 100? |
+| NS1-17 | Hard | Practice | Is 437 a prime number? |
+| NS1-18 | Hard | Practice | Find the sum of all prime numbers between 30 and 50. |
+| NS1-19 | Hard | Practice | The sum of five consecutive even numbers is 340. Find the smallest of them. |
+| NS1-20 | Hard | Practice | Using the digits 4, 0 and 7 once each, form the largest and the smallest 3-digit numbers. Find their difference. |
+| NS1-21 | Hard | Practice | How many pairs of twin primes are there below 50? |
+| NS1-22 | Hard | Practice | If n is an odd number, is n² + n even or odd? |
 
 ## 5. Answers
 
