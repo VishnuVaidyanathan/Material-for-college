@@ -104,12 +104,9 @@ Each topic is a folder. Each subtopic is one file.
 
 ### 14. Probability
 
-1. Basics
-2. Coins
-3. Dice
-4. Cards
-5. Balls and bags
-6. AND and OR rules
+1. Basics, coins and dice
+2. Cards, balls and selections
+3. The OR and AND rules (either/or, independent events, at least one)
 
 ### 15. Mensuration
 
