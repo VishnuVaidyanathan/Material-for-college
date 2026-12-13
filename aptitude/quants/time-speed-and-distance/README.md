@@ -1,0 +1,15 @@
+# Time, Speed and Distance
+
+Class teaches the theory, the rules and a few questions.
+The rest of the questions are for self-practice.
+
+Trains and Boats and streams are part of this topic, because they use the same idea.
+
+| No. | Subtopic | File |
+|---|---|---|
+| 1 | Basics (the formula, changing units, late and early, stoppages) | `01-basics.md` (done) |
+| 2 | Average speed | to do |
+| 3 | Relative speed (meeting and chasing) | to do |
+| 4 | Trains | to do |
+| 5 | Boats and streams | to do |
+| 6 | Races and circular tracks | to do |

@@ -88,27 +88,14 @@ Each topic is a folder. Each subtopic is one file.
 
 ### 12. Time, speed and distance
 
-1. Basics and unit conversion
+1. Basics (the formula, changing units, late and early, stoppages)
 2. Average speed
-3. Relative speed
-4. Meeting and chasing
-5. Late and early problems
-6. Races
-7. Circular tracks
+3. Relative speed (meeting and chasing)
+4. Trains
+5. Boats and streams
+6. Races and circular tracks
 
-### 13. Trains
-
-1. Crossing a pole or a person
-2. Crossing a platform or bridge
-3. Two trains
-
-### 14. Boats and streams
-
-1. Upstream and downstream basics
-2. Finding the speed of boat and stream
-3. Round trips
-
-### 15. Permutation and combination
+### 13. Permutation and combination
 
 1. Counting principle
 2. Factorial
@@ -118,7 +105,7 @@ Each topic is a folder. Each subtopic is one file.
 6. Combinations
 7. Committees and selections
 
-### 16. Probability
+### 14. Probability
 
 1. Basics
 2. Coins
@@ -127,7 +114,7 @@ Each topic is a folder. Each subtopic is one file.
 5. Balls and bags
 6. AND and OR rules
 
-### 17. Mensuration
+### 15. Mensuration
 
 1. Triangles
 2. Squares and rectangles
@@ -139,7 +126,7 @@ Each topic is a folder. Each subtopic is one file.
 8. Cone
 9. Sphere and hemisphere
 
-### 18. Algebra and equations
+### 16. Algebra and equations
 
 1. Linear equations in one variable
 2. Simultaneous equations
@@ -147,21 +134,21 @@ Each topic is a folder. Each subtopic is one file.
 4. Identities
 5. Inequalities
 
-### 19. Progressions
+### 17. Progressions
 
 1. Arithmetic progression
 2. Geometric progression
 3. Harmonic progression
 4. Special series
 
-### 20. Logarithms
+### 18. Logarithms
 
 1. Meaning of a logarithm
 2. Laws of logarithms
 3. Change of base
 4. Solving log equations
 
-### 21. Data interpretation
+### 19. Data interpretation
 
 1. Tables
 2. Bar charts
