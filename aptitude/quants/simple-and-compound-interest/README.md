@@ -1,0 +1,13 @@
+# Simple and Compound Interest
+
+Class teaches the theory, the rules and a few questions.
+The rest of the questions are for self-practice.
+
+Learn Percentages before this topic.
+
+| No. | Subtopic | File |
+|---|---|---|
+| 1 | Simple interest | `01-simple-interest.md` (done) |
+| 2 | Compound interest (yearly, half-yearly and quarterly) | to do |
+| 3 | Difference between compound and simple interest | to do |
+| 4 | Instalments | to do |

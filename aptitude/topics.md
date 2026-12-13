@@ -46,10 +46,9 @@ Each topic is a folder. Each subtopic is one file.
 ### 5. Simple and compound interest
 
 1. Simple interest
-2. Compound interest (yearly)
-3. Half-yearly and quarterly compounding
-4. Difference between CI and SI
-5. Instalments
+2. Compound interest (yearly, half-yearly and quarterly)
+3. Difference between compound and simple interest
+4. Instalments
 
 ### 6. Ratio and proportion
 
