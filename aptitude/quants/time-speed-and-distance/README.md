@@ -8,7 +8,7 @@ Trains and Boats and streams are part of this topic, because they use the same i
 | No. | Subtopic | File |
 |---|---|---|
 | 1 | Basics (the formula, changing units, late and early, stoppages) | `01-basics.md` (done) |
-| 2 | Average speed | to do |
+| 2 | Average speed | `02-average-speed.md` (done) |
 | 3 | Relative speed (meeting and chasing) | to do |
 | 4 | Trains | to do |
 | 5 | Boats and streams | to do |
