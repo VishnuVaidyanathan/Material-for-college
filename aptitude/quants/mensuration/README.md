@@ -7,6 +7,6 @@ The rest of the questions are for self-practice.
 |---|---|---|
 | 1 | Rectangles and squares (with paths, walls, fencing and tiles) | `01-rectangles-and-squares.md` (done) |
 | 2 | Triangles and other four-sided shapes (parallelogram, rhombus, trapezium) | `02-triangles-and-four-sided-shapes.md` (done) |
-| 3 | Circles | to do |
+| 3 | Circles | `03-circles.md` (done) |
 | 4 | Cube, cuboid and cylinder | to do |
 | 5 | Cone, sphere and hemisphere (with melting and recasting) | to do |
