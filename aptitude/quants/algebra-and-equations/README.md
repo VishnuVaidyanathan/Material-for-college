@@ -6,5 +6,5 @@ The rest of the questions are for self-practice.
 | No. | Subtopic | File |
 |---|---|---|
 | 1 | Linear equations (one unknown, two unknowns, word problems) | `01-linear-equations.md` (done) |
-| 2 | Quadratic equations | to do |
+| 2 | Quadratic equations | `02-quadratic-equations.md` (done) |
 | 3 | Identities and inequalities | to do |
