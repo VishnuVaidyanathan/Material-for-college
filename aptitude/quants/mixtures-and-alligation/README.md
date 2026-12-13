@@ -8,5 +8,5 @@ Learn Ratio and proportion and Averages before this topic.
 | No. | Subtopic | File |
 |---|---|---|
 | 1 | The rule of alligation | `01-rule-of-alligation.md` (done) |
-| 2 | Mixtures (two liquids in a ratio, changing the ratio, mixing two mixtures) | to do |
+| 2 | Mixtures (two liquids in a ratio, changing the ratio, mixing two mixtures) | `02-mixtures.md` (done) |
 | 3 | Replacement | to do |
