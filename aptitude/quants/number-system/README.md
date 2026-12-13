@@ -12,7 +12,7 @@ The rest of the questions are for self-practice.
 | 5 | Factors and multiples | `05-factors-and-multiples.md` (done) |
 | 6 | HCF and LCM | `06-hcf-and-lcm.md` (done) |
 | 7 | Fractions and decimals | `07-fractions-and-decimals.md` (done) |
-| 8 | Remainders | to do |
+| 8 | Remainders | `08-remainders.md` (done) |
 | 9 | Unit digit | to do |
 | 10 | Factorials and zeros at the end | to do |
 | 11 | Sum of series | to do |
