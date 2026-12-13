@@ -15,5 +15,5 @@ The rest of the questions are for self-practice.
 | 8 | Remainders | `08-remainders.md` (done) |
 | 9 | Unit digit | `09-unit-digit.md` (done) |
 | 10 | Factorials and zeros at the end | `10-factorials-and-zeros.md` (done) |
-| 11 | Sum of series | to do |
+| 11 | Sum of series | `11-sum-of-series.md` (done) |
 | 12 | Problems on numbers | to do |
