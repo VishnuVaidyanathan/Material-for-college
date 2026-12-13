@@ -38,11 +38,10 @@ Each topic is a folder. Each subtopic is one file.
 
 ### 4. Profit and loss
 
-1. Cost price, selling price, profit and loss
-2. Marked price and discount
-3. Successive discounts
-4. False weights
-5. Articles bought and sold (equal cost and selling price type)
+1. Basics (cost price, selling price, profit and loss percent)
+2. Marked price and discount (including successive discounts)
+3. Special cases (x articles and y articles, buying and selling at different rates, two articles sold at the same price)
+4. False weights (the dishonest dealer)
 
 ### 5. Simple and compound interest
 
