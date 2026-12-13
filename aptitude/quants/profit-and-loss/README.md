@@ -8,6 +8,6 @@ Learn Percentages before this topic.
 | No. | Subtopic | File |
 |---|---|---|
 | 1 | Basics (cost price, selling price, profit and loss percent) | `01-basics.md` (done) |
-| 2 | Marked price and discount (including successive discounts) | to do |
+| 2 | Marked price and discount (including successive discounts) | `02-marked-price-and-discount.md` (done) |
 | 3 | Special cases (x articles and y articles, buying and selling at different rates, two articles sold at the same price) | to do |
 | 4 | False weights (the dishonest dealer) | to do |
