@@ -12,4 +12,4 @@ Trains and Boats and streams are part of this topic, because they use the same i
 | 3 | Relative speed (meeting and chasing) | `03-relative-speed.md` (done) |
 | 4 | Trains | `04-trains.md` (done) |
 | 5 | Boats and streams | `05-boats-and-streams.md` (done) |
-| 6 | Races and circular tracks | to do |
+| 6 | Races and circular tracks | `06-races-and-circular-tracks.md` (done) |
