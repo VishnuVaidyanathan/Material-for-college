@@ -59,15 +59,12 @@ Each topic is a folder. Each subtopic is one file.
 
 ### 7. Partnership
 
-1. Simple partnership
-2. Partnership with different time periods
-3. Working and sleeping partners
+1. Basics (same time and different times)
+2. Special cases (joining late, leaving early, changing capital, working partner)
 
 ### 8. Ages
 
-1. Present age problems
-2. Past and future age problems
-3. Ratio based age problems
+1. Problems on ages (present, past and future ages; ages given as a ratio; sum and difference of ages)
 
 ### 9. Averages
 
