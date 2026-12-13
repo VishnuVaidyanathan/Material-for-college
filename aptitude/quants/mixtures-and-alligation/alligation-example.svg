@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" width="560" height="330" font-family="Arial, Helvetica, sans-serif">
+<rect width="560" height="330" fill="#ffffff"/>
+<text x="280.0" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">Example: rice at ₹30 and ₹45 mixed to get ₹36</text>
+<line x1="150" y1="100" x2="410" y2="240" stroke="#555" stroke-width="2"/>
+<line x1="410" y1="100" x2="150" y2="240" stroke="#555" stroke-width="2"/>
+<rect x="60" y="62" width="180" height="56" rx="8" fill="#e8f1fb" stroke="#2b6cb0" stroke-width="2"/>
+<rect x="320" y="62" width="180" height="56" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="2"/>
+<rect x="205" y="142" width="150" height="56" rx="8" fill="#fff7e0" stroke="#b7791f" stroke-width="2"/>
+<rect x="60" y="222" width="180" height="56" rx="8" fill="#e8f1fb" stroke="#2b6cb0" stroke-width="2"/>
+<rect x="320" y="222" width="180" height="56" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="2"/>
+<text x="150" y="86" text-anchor="middle" font-size="13" fill="#444">Cheaper rice</text>
+<text x="150" y="107" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">₹30</text>
+<text x="410" y="86" text-anchor="middle" font-size="13" fill="#444">Dearer rice</text>
+<text x="410" y="107" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">₹45</text>
+<text x="280" y="166" text-anchor="middle" font-size="13" fill="#444">Mixture</text>
+<text x="280" y="187" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">₹36</text>
+<text x="150" y="246" text-anchor="middle" font-size="13" fill="#444">Parts of cheaper</text>
+<text x="150" y="267" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">45 − 36 = 9</text>
+<text x="410" y="246" text-anchor="middle" font-size="13" fill="#444">Parts of dearer</text>
+<text x="410" y="267" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">36 − 30 = 6</text>
+<text x="280.0" y="312" text-anchor="middle" font-size="15" fill="#1a1a1a">Cheaper : Dearer = 9 : 6 = 3 : 2</text>
+</svg>

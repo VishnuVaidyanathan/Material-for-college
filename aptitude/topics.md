@@ -73,10 +73,9 @@ Each topic is a folder. Each subtopic is one file.
 
 ### 10. Mixtures and alligation
 
-1. Rule of alligation
-2. Mixing two items
-3. Replacement of mixture
-4. Change of ratio in a mixture
+1. The rule of alligation
+2. Mixtures (two liquids in a ratio, changing the ratio, mixing two mixtures)
+3. Replacement
 
 ### 11. Time and work
 

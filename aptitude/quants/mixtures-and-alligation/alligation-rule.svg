@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" width="560" height="330" font-family="Arial, Helvetica, sans-serif">
+<rect width="560" height="330" fill="#ffffff"/>
+<text x="280.0" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">The rule of alligation</text>
+<line x1="150" y1="100" x2="410" y2="240" stroke="#555" stroke-width="2"/>
+<line x1="410" y1="100" x2="150" y2="240" stroke="#555" stroke-width="2"/>
+<rect x="60" y="62" width="180" height="56" rx="8" fill="#e8f1fb" stroke="#2b6cb0" stroke-width="2"/>
+<rect x="320" y="62" width="180" height="56" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="2"/>
+<rect x="205" y="142" width="150" height="56" rx="8" fill="#fff7e0" stroke="#b7791f" stroke-width="2"/>
+<rect x="60" y="222" width="180" height="56" rx="8" fill="#e8f1fb" stroke="#2b6cb0" stroke-width="2"/>
+<rect x="320" y="222" width="180" height="56" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="2"/>
+<text x="150" y="86" text-anchor="middle" font-size="13" fill="#444">Cheaper price</text>
+<text x="150" y="107" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">c</text>
+<text x="410" y="86" text-anchor="middle" font-size="13" fill="#444">Dearer price</text>
+<text x="410" y="107" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">d</text>
+<text x="280" y="166" text-anchor="middle" font-size="13" fill="#444">Mean price</text>
+<text x="280" y="187" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">m</text>
+<text x="150" y="246" text-anchor="middle" font-size="13" fill="#444">Quantity of cheaper</text>
+<text x="150" y="267" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">d − m</text>
+<text x="410" y="246" text-anchor="middle" font-size="13" fill="#444">Quantity of dearer</text>
+<text x="410" y="267" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">m − c</text>
+<text x="280.0" y="312" text-anchor="middle" font-size="15" fill="#1a1a1a">Cheaper : Dearer = (d − m) : (m − c)</text>
+</svg>
