@@ -97,13 +97,10 @@ Each topic is a folder. Each subtopic is one file.
 
 ### 13. Permutation and combination
 
-1. Counting principle
-2. Factorial
-3. Permutations
-4. Words and repetition
-5. Circular arrangement
-6. Combinations
-7. Committees and selections
+1. The counting principle (AND and OR, the boxes method, factorial)
+2. Permutations (arranging things in order)
+3. Words and circular arrangements
+4. Combinations (choosing things)
 
 ### 14. Probability
 

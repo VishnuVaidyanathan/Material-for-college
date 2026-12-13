@@ -1,0 +1,11 @@
+# Permutation and Combination
+
+Class teaches the theory, the rules and a few questions.
+The rest of the questions are for self-practice.
+
+| No. | Subtopic | File |
+|---|---|---|
+| 1 | The counting principle (AND and OR, the boxes method, factorial) | `01-counting-principle.md` (done) |
+| 2 | Permutations (arranging things in order) | to do |
+| 3 | Words and circular arrangements | to do |
+| 4 | Combinations (choosing things) | to do |
