@@ -68,11 +68,8 @@ Each topic is a folder. Each subtopic is one file.
 
 ### 9. Averages
 
-1. Basic average
-2. Adding or removing a member
-3. Replacing a member
-4. Weighted average
-5. Wrong entry and average speed
+1. Basics (average and total, a run of numbers, combined average)
+2. Changes in a group (a member joins, leaves or is replaced; a wrong entry; ages over time)
 
 ### 10. Mixtures and alligation
 
