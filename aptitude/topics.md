@@ -4,30 +4,187 @@ First draft. Topics can be added later if any are missed.
 
 ## Quants
 
-1. Number system
-2. HCF and LCM
-3. Simplification and approximation
-4. Surds and indices
-5. Percentages
-6. Profit and loss
-7. Simple and compound interest
-8. Ratio and proportion
-9. Partnership
-10. Ages
-11. Averages
-12. Mixtures and alligation
-13. Time and work
-14. Pipes and cisterns
-15. Time, speed and distance
-16. Trains
-17. Boats and streams
-18. Permutation and combination
-19. Probability
-20. Mensuration (2D and 3D)
-21. Algebra and equations
-22. Progressions (AP, GP)
-23. Logarithms
-24. Data interpretation
+Each topic is a folder. Each subtopic is one file.
+
+### 1. Number system
+
+1. Types of numbers (natural, whole, prime, place value and face value)
+2. Speed maths (fast multiplication, squares, cubes, roots)
+3. BODMAS, simplification and approximation
+4. Divisibility rules
+5. Factors and multiples (prime factors, number of factors, sum of factors)
+6. HCF and LCM
+7. Fractions and decimals (including recurring decimals)
+8. Remainders
+9. Unit digit
+10. Factorials and zeros at the end
+11. Sum of series (natural, odd, even, squares, cubes)
+12. Problems on numbers (digits, consecutive numbers, word problems)
+
+### 2. Surds and indices
+
+1. Laws of indices
+2. Surds and rationalising
+3. Comparing surds
+4. Equations with powers
+
+### 3. Percentages
+
+1. Basics and the fraction to percent table
+2. Percentage increase and decrease
+3. Successive changes
+4. Population and depreciation
+5. Marks, income and expenditure
+6. Elections and votes
+
+### 4. Profit and loss
+
+1. Cost price, selling price, profit and loss
+2. Marked price and discount
+3. Successive discounts
+4. False weights
+5. Articles bought and sold (equal cost and selling price type)
+
+### 5. Simple and compound interest
+
+1. Simple interest
+2. Compound interest (yearly)
+3. Half-yearly and quarterly compounding
+4. Difference between CI and SI
+5. Instalments
+
+### 6. Ratio and proportion
+
+1. Ratio basics
+2. Proportion (mean, third and fourth proportional)
+3. Combining ratios
+4. Direct and inverse variation
+5. Coins, income and expense problems
+
+### 7. Partnership
+
+1. Simple partnership
+2. Partnership with different time periods
+3. Working and sleeping partners
+
+### 8. Ages
+
+1. Present age problems
+2. Past and future age problems
+3. Ratio based age problems
+
+### 9. Averages
+
+1. Basic average
+2. Adding or removing a member
+3. Replacing a member
+4. Weighted average
+5. Wrong entry and average speed
+
+### 10. Mixtures and alligation
+
+1. Rule of alligation
+2. Mixing two items
+3. Replacement of mixture
+4. Change of ratio in a mixture
+
+### 11. Time and work
+
+1. Basics of work and time
+2. Efficiency
+3. Men and days (chain rule)
+4. Work and wages
+5. Leaving and joining
+6. Alternate days
+
+### 12. Pipes and cisterns
+
+1. Inlet pipes
+2. Inlets, outlets and leaks
+3. Pipes opened alternately
+
+### 13. Time, speed and distance
+
+1. Basics and unit conversion
+2. Average speed
+3. Relative speed
+4. Meeting and chasing
+5. Late and early problems
+6. Races
+7. Circular tracks
+
+### 14. Trains
+
+1. Crossing a pole or a person
+2. Crossing a platform or bridge
+3. Two trains
+
+### 15. Boats and streams
+
+1. Upstream and downstream basics
+2. Finding the speed of boat and stream
+3. Round trips
+
+### 16. Permutation and combination
+
+1. Counting principle
+2. Factorial
+3. Permutations
+4. Words and repetition
+5. Circular arrangement
+6. Combinations
+7. Committees and selections
+
+### 17. Probability
+
+1. Basics
+2. Coins
+3. Dice
+4. Cards
+5. Balls and bags
+6. AND and OR rules
+
+### 18. Mensuration
+
+1. Triangles
+2. Squares and rectangles
+3. Circles
+4. Parallelogram, rhombus and trapezium
+5. Paths, walls and fencing
+6. Cube and cuboid
+7. Cylinder
+8. Cone
+9. Sphere and hemisphere
+
+### 19. Algebra and equations
+
+1. Linear equations in one variable
+2. Simultaneous equations
+3. Quadratic equations
+4. Identities
+5. Inequalities
+
+### 20. Progressions
+
+1. Arithmetic progression
+2. Geometric progression
+3. Harmonic progression
+4. Special series
+
+### 21. Logarithms
+
+1. Meaning of a logarithm
+2. Laws of logarithms
+3. Change of base
+4. Solving log equations
+
+### 22. Data interpretation
+
+1. Tables
+2. Bar charts
+3. Line charts
+4. Pie charts
+5. Mixed charts and caselets
 
 ## Reasoning
 

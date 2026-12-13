@@ -1,11 +1,13 @@
 # Rules for this material
 
 This repo holds study material for students of Arts and Science colleges and Engineering colleges.
-The material comes first. Any system is built later, on top of it.
+The material comes first. Any system (AI tutor, app) is built later, on top of it.
+
+We are not handing out question sets. We are making the student learn each topic fully.
 
 ## How the material is sorted
 
-**Level 1: four main folders**
+**Level 1: main folders**
 
 - `aptitude/`
 - `soft-skills/`
@@ -22,35 +24,40 @@ The material comes first. Any system is built later, on top of it.
 
 **Level 3: topic**
 
-- One file per topic.
-- File names are in small letters with hyphens, like `time-and-work.md`.
+- One folder per topic, like `number-system/`.
 
-If a topic is missed, it is added later in the right folder.
+**Level 4: subtopic**
 
-## How each topic file is written
+- Every topic is split into subtopics before any writing starts.
+- One file per subtopic, numbered in teaching order, like `04-divisibility-rules.md`.
+
+If a topic or subtopic is missed, it is added later in the right place.
+
+## How each subtopic file is written
 
 1. A student can learn it alone, with no teacher and no other book.
 2. Simple English. Short sentences.
 3. Same order in every file:
-   1. Idea
-   2. Formula or rule
+   1. Theory
+   2. Formulas and rules
    3. Solved examples
    4. Practice questions
-   5. Answers
-4. Every answer is checked before it goes in.
-5. Every question carries four things, so an AI tutor or app can use it later:
+   5. Answers with worked solutions
+4. Theory and formulas come first. Questions come only after the idea is explained.
+5. The number of questions is not fixed. It is decided by what the student needs to understand the subtopic fully. Never fewer than 15 to 20.
+6. Every answer is checked before it goes in.
+7. Every question carries four things, so an AI tutor or app can use it later:
    - a number
    - a level (easy, medium, hard)
    - the answer
    - the worked solution
-6. Every question is our own. We may read old papers to learn the type and level,
+8. Every question is our own. We may read old papers to learn the type and level,
    but our question has its own numbers, names and story. Changing a few words is still copying.
 
 ## Order of work
 
-1. Aptitude topics list (done, see `aptitude/topics.md`)
-2. Soft skills topics list
-3. Material for each aptitude topic, one by one
-4. Soft skills material
-5. Technical, department by department
-6. Competitive exams
+1. Aptitude topics list with subtopics (see `aptitude/topics.md`)
+2. Material for each aptitude subtopic, one by one
+3. Soft skills topics list, then material
+4. Technical, department by department
+5. Competitive exams
