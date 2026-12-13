@@ -56,6 +56,13 @@ If a topic or subtopic is missed, it is added later in the right place.
 9. Every question is our own. We may read old papers to learn the type and level,
    but our question has its own numbers, names and story. Changing a few words is still copying.
 
+## Maths symbols and diagrams
+
+- Plain text is used where it reads fine (², ×, ÷, √).
+- LaTeX is used only where the maths needs it, like stacked fractions, roots inside roots and logarithms.
+- Every diagram is drawn with code and saved as an SVG image in the same folder as the topic file.
+- Recurring decimals are written with dots, like 0.333...
+
 ## Order of work
 
 1. Aptitude topics list with subtopics (see `aptitude/topics.md`)
