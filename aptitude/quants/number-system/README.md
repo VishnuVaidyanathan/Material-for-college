@@ -10,7 +10,7 @@ The rest of the questions are for self-practice.
 | 3 | BODMAS, simplification and approximation | `03-bodmas-simplification-approximation.md` (done) |
 | 4 | Divisibility rules | `04-divisibility-rules.md` (done) |
 | 5 | Factors and multiples | `05-factors-and-multiples.md` (done) |
-| 6 | HCF and LCM | to do |
+| 6 | HCF and LCM | `06-hcf-and-lcm.md` (done) |
 | 7 | Fractions and decimals | to do |
 | 8 | Remainders | to do |
 | 9 | Unit digit | to do |
