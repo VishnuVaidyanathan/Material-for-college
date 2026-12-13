@@ -11,6 +11,7 @@ The material comes first. Any system is built later, on top of it.
 - `soft-skills/`
 - `technical/`
 - `competitive-exams/`
+- `company-papers/` (test patterns and our own model papers, company by company)
 
 **Level 2**
 
@@ -37,6 +38,11 @@ If a topic is missed, it is added later in the right folder.
    4. Practice questions
    5. Answers
 4. Every answer is checked before it goes in.
+5. Every question carries four things, so an AI tutor or app can use it later:
+   - a number
+   - a level (easy, medium, hard)
+   - the answer
+   - the worked solution
 
 ## Order of work
 
