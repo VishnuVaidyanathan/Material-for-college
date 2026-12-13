@@ -84,14 +84,9 @@ Each topic is a folder. Each subtopic is one file.
 3. Chain rule (men, days, hours and work)
 4. Leaving, joining and alternate days
 5. Work and wages
+6. Pipes and cisterns
 
-### 12. Pipes and cisterns
-
-1. Inlet pipes
-2. Inlets, outlets and leaks
-3. Pipes opened alternately
-
-### 13. Time, speed and distance
+### 12. Time, speed and distance
 
 1. Basics and unit conversion
 2. Average speed
@@ -101,19 +96,19 @@ Each topic is a folder. Each subtopic is one file.
 6. Races
 7. Circular tracks
 
-### 14. Trains
+### 13. Trains
 
 1. Crossing a pole or a person
 2. Crossing a platform or bridge
 3. Two trains
 
-### 15. Boats and streams
+### 14. Boats and streams
 
 1. Upstream and downstream basics
 2. Finding the speed of boat and stream
 3. Round trips
 
-### 16. Permutation and combination
+### 15. Permutation and combination
 
 1. Counting principle
 2. Factorial
@@ -123,7 +118,7 @@ Each topic is a folder. Each subtopic is one file.
 6. Combinations
 7. Committees and selections
 
-### 17. Probability
+### 16. Probability
 
 1. Basics
 2. Coins
@@ -132,7 +127,7 @@ Each topic is a folder. Each subtopic is one file.
 5. Balls and bags
 6. AND and OR rules
 
-### 18. Mensuration
+### 17. Mensuration
 
 1. Triangles
 2. Squares and rectangles
@@ -144,7 +139,7 @@ Each topic is a folder. Each subtopic is one file.
 8. Cone
 9. Sphere and hemisphere
 
-### 19. Algebra and equations
+### 18. Algebra and equations
 
 1. Linear equations in one variable
 2. Simultaneous equations
@@ -152,21 +147,21 @@ Each topic is a folder. Each subtopic is one file.
 4. Identities
 5. Inequalities
 
-### 20. Progressions
+### 19. Progressions
 
 1. Arithmetic progression
 2. Geometric progression
 3. Harmonic progression
 4. Special series
 
-### 21. Logarithms
+### 20. Logarithms
 
 1. Meaning of a logarithm
 2. Laws of logarithms
 3. Change of base
 4. Solving log equations
 
-### 22. Data interpretation
+### 21. Data interpretation
 
 1. Tables
 2. Bar charts
