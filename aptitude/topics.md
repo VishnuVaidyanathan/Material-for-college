@@ -132,10 +132,9 @@ Each topic is a folder. Each subtopic is one file.
 ### 19. Data interpretation
 
 1. Tables
-2. Bar charts
-3. Line charts
-4. Pie charts
-5. Mixed charts and caselets
+2. Bar charts and line graphs
+3. Pie charts
+4. Mixed charts and caselets
 
 ## Reasoning
 
