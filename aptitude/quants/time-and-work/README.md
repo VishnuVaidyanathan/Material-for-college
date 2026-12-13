@@ -12,4 +12,4 @@ Pipes and cisterns is part of this topic, because it uses the same idea.
 | 3 | Chain rule (men, days, hours and work) | `03-chain-rule.md` (done) |
 | 4 | Leaving, joining and alternate days | `04-leaving-joining-alternate-days.md` (done) |
 | 5 | Work and wages | `05-work-and-wages.md` (done) |
-| 6 | Pipes and cisterns | to do |
+| 6 | Pipes and cisterns | `06-pipes-and-cisterns.md` (done) |
