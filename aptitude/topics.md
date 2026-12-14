@@ -163,6 +163,8 @@ Each reasoning topic is one file. A topic is split into more files only when it 
 
 ## Verbal
 
+Each verbal topic is one file. A topic is split into more files only when it is necessary.
+
 1. Synonyms and antonyms
 2. Idioms and phrases
 3. One-word substitution
@@ -170,6 +172,7 @@ Each reasoning topic is one file. A topic is split into more files only when it 
 5. Fill in the blanks
 6. Cloze test
 7. Error spotting
+    - Split into 4 files: (1) Subject and verb agreement, (2) Tenses, (3) Articles and prepositions, (4) Pronouns, adjectives, adverbs and other errors
 8. Sentence correction
 9. Sentence rearrangement (para jumbles)
 10. Sentence completion
