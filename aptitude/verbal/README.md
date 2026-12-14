@@ -17,7 +17,7 @@ Each topic is one file. A topic is split into more files only when it is necessa
 | 8 | Sentence correction | `sentence-correction/01-sentence-correction.md` (done) |
 | 9 | Sentence rearrangement (para jumbles) | `sentence-rearrangement/01-sentence-rearrangement.md` (done) |
 | 10 | Sentence completion | `sentence-completion/01-sentence-completion.md` (done) |
-| 11 | Active and passive voice | to do |
+| 11 | Active and passive voice | `active-and-passive-voice/01-active-and-passive-voice.md` (done) |
 | 12 | Direct and indirect speech | to do |
 | 13 | Reading comprehension | to do |
 | 14 | Verbal analogy | to do |
