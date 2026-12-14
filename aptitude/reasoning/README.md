@@ -25,4 +25,4 @@ Each topic is one file. A topic is split into more files only when it is necessa
 | 16 | Venn diagrams | `venn-diagrams/01-venn-diagrams.md` (done) |
 | 17 | Input and output | `input-and-output/01-input-and-output.md` (done) |
 | 18 | Inequalities | `inequalities/01-inequalities.md` (done) |
-| 19 | Non-verbal (3 files, because it is asked a lot in recent exams) | `non-verbal/01-figure-series-analogy-and-odd-figure.md` (done), 02 Mirror and water images (to do), 03 Paper folding, cutting, and counting figures (to do) |
+| 19 | Non-verbal (3 files, because it is asked a lot in recent exams) | `non-verbal/01-figure-series-analogy-and-odd-figure.md` (done), `non-verbal/02-mirror-and-water-images.md` (done), 03 Paper folding, cutting, and counting figures (to do) |
