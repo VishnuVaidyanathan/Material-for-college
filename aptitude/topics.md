@@ -159,6 +159,7 @@ Each reasoning topic is one file. A topic is split into more files only when it 
 17. Input and output
 18. Inequalities
 19. Non-verbal (figures, mirror and water images, paper folding)
+    - Split into 3 files: (1) Figure series, analogy and odd figure, (2) Mirror and water images, (3) Paper folding, cutting, and counting figures
 
 ## Verbal
 
