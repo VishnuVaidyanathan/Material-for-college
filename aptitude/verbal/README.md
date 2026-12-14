@@ -13,7 +13,7 @@ Each topic is one file. A topic is split into more files only when it is necessa
 | 4 | Spelling | `spelling/01-spelling.md` (done) |
 | 5 | Fill in the blanks | `fill-in-the-blanks/01-fill-in-the-blanks.md` (done) |
 | 6 | Cloze test | `cloze-test/01-cloze-test.md` (done) |
-| 7 | Error spotting (4 files, because it carries the grammar rules) | `error-spotting/01-subject-and-verb-agreement.md` (done), 02 Tenses (to do), 03 Articles and prepositions (to do), 04 Pronouns, adjectives, adverbs and other errors (to do) |
+| 7 | Error spotting (4 files, because it carries the grammar rules) | `error-spotting/01-subject-and-verb-agreement.md` (done), `error-spotting/02-tenses.md` (done), 03 Articles and prepositions (to do), 04 Pronouns, adjectives, adverbs and other errors (to do) |
 | 8 | Sentence correction | to do |
 | 9 | Sentence rearrangement (para jumbles) | to do |
 | 10 | Sentence completion | to do |
