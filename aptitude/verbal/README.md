@@ -9,7 +9,7 @@ Each topic is one file. A topic is split into more files only when it is necessa
 |---|---|---|
 | 1 | Synonyms and antonyms | `synonyms-and-antonyms/01-synonyms-and-antonyms.md` (done) |
 | 2 | Idioms and phrases | `idioms-and-phrases/01-idioms-and-phrases.md` (done) |
-| 3 | One-word substitution | to do |
+| 3 | One-word substitution | `one-word-substitution/01-one-word-substitution.md` (done) |
 | 4 | Spelling | to do |
 | 5 | Fill in the blanks | to do |
 | 6 | Cloze test | to do |
