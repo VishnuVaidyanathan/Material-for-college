@@ -16,7 +16,7 @@ Each topic is one file. A topic is split into more files only when it is necessa
 | 7 | Ranking and order | `ranking-and-order/01-ranking-and-order.md` (done) |
 | 8 | Seating arrangement | `seating-arrangement/01-seating-arrangement.md` (done) |
 | 9 | Puzzles | `puzzles/01-puzzles.md` (done) |
-| 10 | Syllogism | to do |
+| 10 | Syllogism | `syllogism/01-syllogism.md` (done) |
 | 11 | Statements (assumptions, conclusions, arguments) | to do |
 | 12 | Data sufficiency | to do |
 | 13 | Clocks | to do |
