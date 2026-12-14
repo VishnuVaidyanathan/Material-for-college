@@ -216,19 +216,19 @@ In every question, choose:
 | SY1-17 | Medium | Class | Statements: Some doors are exits. All exits are frames. Conclusions: I. All doors being frames is a possibility. II. Some doors are frames. |
 | SY1-18 | Medium | Class | Statements: No gate is a hall. All inns are halls. Conclusions: I. Some gates being inns is a possibility. II. No gate is an inn. |
 | SY1-19 | Medium | Practice | Statements: All jars are kettles. Some kettles are lids. Conclusions: I. All lids being jars is a possibility. II. Some jars are lids. |
-| SY1-20 | Hard | Practice | Statements: All ants are bees. All bees are crows. All crows are ducks. Conclusions: I. All ants are ducks. II. Some ducks are ants. |
+| SY1-20 | Hard | Practice | Statements: All ants are bees. All bees are crows. All crows are ducks. Conclusions: I. All ants are ducks. II. All ducks are ants. |
 | SY1-21 | Hard | Practice | Statements: All pens are inks. Some inks are jars. No jar is a kite. Conclusions: I. Some pens are jars. II. Some inks are not kites. |
 | SY1-22 | Hard | Class | Statements: Some lions are tigers. All tigers are cats. No cat is a dog. Conclusions: I. Some lions are not dogs. II. No tiger is a dog. |
-| SY1-23 | Hard | Practice | Statements: All roses are flowers. No flower is a stone. All rocks are stones. Conclusions: I. No rose is a rock. II. No rock is a flower. |
+| SY1-23 | Hard | Practice | Statements: All roses are flowers. No flower is a stone. All rocks are stones. Conclusions: I. Some roses are rocks. II. Some rocks are flowers. |
 | SY1-24 | Hard | Practice | Statements: Some trains are buses. Some buses are cars. Some cars are vans. Conclusions: I. Some trains are vans. II. No train is a van. |
 | SY1-25 | Hard | Class | Statements: All plates are steel things. All spoons are steel things. No steel thing is a wooden thing. Conclusions: I. Some plates are spoons. II. All spoons are plates. |
-| SY1-26 | Hard | Practice | Statements: All singers are artists. Some singers are dancers. All dancers are actors. Conclusions: I. Some artists are actors. II. Some artists are dancers. |
+| SY1-26 | Hard | Practice | Statements: All singers are artists. Some singers are dancers. All dancers are actors. Conclusions: I. All artists are actors. II. All dancers are singers. |
 | SY1-27 | Hard | Practice | Statements: No fan is a light. All lights are bulbs. Some bulbs are tubes. Conclusions: I. Some bulbs are not fans. II. No fan is a tube. |
 | SY1-28 | Hard | Class | Statements: All kids are boys. All boys are students. Some students are players. Conclusions: I. Some kids being players is a possibility. II. All kids are students. |
 | SY1-29 | Hard | Practice | Statements: Some papers are files. No file is a book. All books are notes. Conclusions: I. Some papers are not books. II. Some notes are not files. |
 | SY1-30 | Hard | Practice | Statements: All grapes are fruits. No grape is a nut. All almonds are nuts. Conclusions: I. No fruit is a nut. II. No almond is a grape. |
 | SY1-31 | Hard | Practice | Statements: All mugs are cups. Some cups are glasses. All glasses are bottles. Conclusions: I. Some cups are bottles. II. All mugs being bottles is a possibility. |
-| SY1-32 | Hard | Practice | Statements: No coin is a note. No note is a card. All tickets are cards. Conclusions: I. All coins being cards is a possibility. II. No ticket is a note. |
+| SY1-32 | Hard | Practice | Statements: No coin is a note. No note is a card. All tickets are cards. Conclusions: I. Some coins are cards. II. No coin is a card. |
 
 ## 5. Answers
 
@@ -289,8 +289,8 @@ All inns are halls, and no gate is a hall. So no gate is an inn (II). That rules
 **SY1-19. Answer: (a) Only I follows**
 The lids may all lie inside jars without breaking any statement, so I is possible. II is a definite claim and need not be true.
 
-**SY1-20. Answer: (e) Both follow**
-All + All + All: all ants are ducks (I). Turned round: some ducks are ants (II).
+**SY1-20. Answer: (a) Only I follows**
+All + All + All: all ants are ducks (I). Turned round, this gives only "some ducks are ants", not all. II does not follow.
 
 **SY1-21. Answer: (b) Only II follows**
 The inks that are jars are not kites: some inks are not kites (II). The inks that are jars need not be pens, so I fails.
@@ -298,8 +298,8 @@ The inks that are jars are not kites: some inks are not kites (II). The inks tha
 **SY1-22. Answer: (e) Both follow**
 All tigers are cats, and no cat is a dog: no tiger is a dog (II). Some lions are tigers, so those lions are not dogs (I).
 
-**SY1-23. Answer: (e) Both follow**
-All rocks are stones, and no flower is a stone: no rock is a flower (II). All roses are flowers, so no rose is a rock (I).
+**SY1-23. Answer: (d) Neither follows**
+All rocks are stones, and no flower is a stone. So no rock is a flower, and II is false. All roses are flowers, so no rose is a rock, and I is false.
 
 **SY1-24. Answer: (c) Either I or II follows**
 Three "Some" statements give nothing. Neither follows alone. Same terms, complementary pair.
@@ -307,8 +307,8 @@ Three "Some" statements give nothing. Neither follows alone. Same terms, complem
 **SY1-25. Answer: (d) Neither follows**
 Plates and spoons are both inside steel things, but they need not overlap. I and II are not a complementary pair.
 
-**SY1-26. Answer: (e) Both follow**
-The singers who are dancers are also artists: some artists are dancers (II). Those dancers are actors: some artists are actors (I).
+**SY1-26. Answer: (d) Neither follows**
+Only some artists are known to be actors (the singers who are dancers), not all. I fails. "Some singers are dancers" does not mean all dancers are singers. II fails. The terms of I and II are different.
 
 **SY1-27. Answer: (a) Only I follows**
 The lights are bulbs, and no light is a fan: some bulbs are not fans (I). Fans may still be tubes, so II fails.
@@ -325,5 +325,5 @@ All almonds are nuts, and no grape is a nut: no almond is a grape (II). Fruits o
 **SY1-31. Answer: (e) Both follow**
 The cups that are glasses are bottles: some cups are bottles (I). Nothing stops all mugs from being bottles, so II is possible.
 
-**SY1-32. Answer: (e) Both follow**
-All tickets are cards, and no note is a card: no ticket is a note (II). Coins and cards are not linked by any definite statement, so all coins may be cards (I).
+**SY1-32. Answer: (c) Either I or II follows**
+No + No gives nothing, so coins and cards are not linked by any definite statement. Neither follows alone. Same terms, complementary pair (Some and No).
