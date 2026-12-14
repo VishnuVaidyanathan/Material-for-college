@@ -8,7 +8,7 @@ Each topic is one file. A topic is split into more files only when it is necessa
 | No. | Topic | File |
 |---|---|---|
 | 1 | Number and letter series | `number-and-letter-series/01-number-and-letter-series.md` (done) |
-| 2 | Analogy | to do |
+| 2 | Analogy | `analogy/01-analogy.md` (done) |
 | 3 | Odd one out | to do |
 | 4 | Coding and decoding | to do |
 | 5 | Blood relations | to do |
