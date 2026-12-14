@@ -10,7 +10,7 @@ Each topic is one file. A topic is split into more files only when it is necessa
 | 1 | Number and letter series | `number-and-letter-series/01-number-and-letter-series.md` (done) |
 | 2 | Analogy | `analogy/01-analogy.md` (done) |
 | 3 | Odd one out | `odd-one-out/01-odd-one-out.md` (done) |
-| 4 | Coding and decoding | to do |
+| 4 | Coding and decoding | `coding-and-decoding/01-coding-and-decoding.md` (done) |
 | 5 | Blood relations | to do |
 | 6 | Directions | to do |
 | 7 | Ranking and order | to do |
