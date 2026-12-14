@@ -267,56 +267,56 @@ Each sentence is divided into three parts, (a), (b) and (c). Find the part that 
 | No. | Level | Use | Question |
 |---|---|---|---|
 | ES3-01 | Easy | Practice | He is doctor (a) / in a (b) / government hospital. (c) / No error (d) |
-| ES3-02 | Easy | Practice | She bought (a) / a umbrella (b) / from the shop. (c) / No error (d) |
+| ES3-02 | Easy | Practice | She bought a umbrella (a) / from (b) / the shop. (c) / No error (d) |
 | ES3-03 | Easy | Practice | The Chennai (a) / is a (b) / big city. (c) / No error (d) |
 | ES3-04 | Easy | Practice | Sun rises (a) / in (b) / the east. (c) / No error (d) |
 | ES3-05 | Easy | Practice | He is (a) / known as (b) / a honest man. (c) / No error (d) |
-| ES3-06 | Easy | Practice | We play (a) / the football (b) / in the evening. (c) / No error (d) |
+| ES3-06 | Easy | Practice | Every evening (a) / we play (b) / the football. (c) / No error (d) |
 | ES3-07 | Easy | Practice | She is (a) / the tallest girl (b) / in the class. (c) / No error (d) |
 | ES3-08 | Medium | Class | He gave me (a) / some useful tips and (b) / an advice about my career. (c) / No error (d) |
 | ES3-09 | Medium | Practice | The honesty (a) / is the (b) / best policy. (c) / No error (d) |
 | ES3-10 | Medium | Practice | I went (a) / to the bed (b) / at ten last night. (c) / No error (d) |
 | ES3-11 | Medium | Practice | He came (a) / to the office (b) / by the bus this morning. (c) / No error (d) |
-| ES3-12 | Medium | Practice | He is (a) / an European (b) / by birth. (c) / No error (d) |
+| ES3-12 | Medium | Practice | He is an European (a) / by (b) / birth. (c) / No error (d) |
 | ES3-13 | Medium | Practice | Ganga is (a) / the longest river (b) / in India. (c) / No error (d) |
-| ES3-14 | Medium | Practice | She is (a) / best student (b) / in our college. (c) / No error (d) |
+| ES3-14 | Medium | Practice | She is best student (a) / in (b) / our college. (c) / No error (d) |
 | ES3-15 | Medium | Practice | He is (a) / an MLA (b) / from our district. (c) / No error (d) |
 | ES3-16 | Medium | Practice | What (a) / beautiful picture (b) / this is! (c) / No error (d) |
 | ES3-17 | Medium | Practice | I have (a) / a good news (b) / for you. (c) / No error (d) |
 | ES3-18 | Hard | Class | The more (a) / you read, (b) / more you learn. (c) / No error (d) |
-| ES3-19 | Hard | Practice | It is (a) / an unique (b) / opportunity. (c) / No error (d) |
+| ES3-19 | Hard | Practice | It is an unique (a) / opportunity (b) / for you. (c) / No error (d) |
 | ES3-20 | Hard | Class | The man (a) / is the only animal (b) / that can laugh. (c) / No error (d) |
 | ES3-21 | Hard | Practice | The rich (a) / should help (b) / poor. (c) / No error (d) |
 | ES3-22 | Hard | Class | I have (a) / few friends here, (b) / so I am never alone. (c) / No error (d) |
 | ES3-23 | Hard | Practice | He is (a) / such nice person (b) / that everyone likes him. (c) / No error (d) |
-| ES3-24 | Hard | Practice | She plays (a) / violin (b) / very well. (c) / No error (d) |
+| ES3-24 | Hard | Practice | My sister (a) / can play (b) / violin very well. (c) / No error (d) |
 
 ### Part B: Prepositions
 
 | No. | Level | Use | Question |
 |---|---|---|---|
 | ES3-25 | Easy | Practice | We discussed about (a) / the plan (b) / in the meeting. (c) / No error (d) |
-| ES3-26 | Easy | Practice | He reached (a) / to the station (b) / on time. (c) / No error (d) |
+| ES3-26 | Easy | Practice | He reached to (a) / the station (b) / on time. (c) / No error (d) |
 | ES3-27 | Easy | Practice | She is (a) / very good (b) / in mathematics. (c) / No error (d) |
 | ES3-28 | Easy | Practice | I am (a) / waiting you (b) / at the gate. (c) / No error (d) |
 | ES3-29 | Easy | Practice | The meeting (a) / will start (b) / at 10 o'clock. (c) / No error (d) |
 | ES3-30 | Easy | Practice | Please (a) / listen me (b) / carefully. (c) / No error (d) |
 | ES3-31 | Medium | Class | He entered into (a) / the room (b) / without knocking. (c) / No error (d) |
-| ES3-32 | Medium | Practice | She is (a) / married with (b) / a doctor. (c) / No error (d) |
+| ES3-32 | Medium | Practice | She is (a) / happily (b) / married with a doctor. (c) / No error (d) |
 | ES3-33 | Medium | Practice | This pen (a) / is different (b) / than that one. (c) / No error (d) |
-| ES3-34 | Medium | Class | Divide the money (a) / among (b) / the two brothers. (c) / No error (d) |
+| ES3-34 | Medium | Class | Divide (a) / the money (b) / among the two brothers. (c) / No error (d) |
 | ES3-35 | Medium | Class | He has been (a) / absent (b) / from Monday. (c) / No error (d) |
-| ES3-36 | Medium | Practice | I met him (a) / on last Sunday (b) / at the temple. (c) / No error (d) |
+| ES3-36 | Medium | Practice | I met him (a) / at the temple (b) / on last Sunday. (c) / No error (d) |
 | ES3-37 | Medium | Practice | He ordered for (a) / two cups (b) / of tea. (c) / No error (d) |
-| ES3-38 | Medium | Practice | He went (a) / to abroad (b) / for higher studies. (c) / No error (d) |
+| ES3-38 | Medium | Practice | He went to abroad (a) / for (b) / higher studies. (c) / No error (d) |
 | ES3-39 | Medium | Practice | The letter (a) / was written (b) / by a pen. (c) / No error (d) |
 | ES3-40 | Medium | Practice | He is (a) / confident of (b) / his success. (c) / No error (d) |
 | ES3-41 | Hard | Class | The teacher (a) / explained us (b) / the lesson. (c) / No error (d) |
-| ES3-42 | Hard | Practice | He was (a) / accused for (b) / theft. (c) / No error (d) |
+| ES3-42 | Hard | Practice | The clerk (a) / was (b) / accused for theft. (c) / No error (d) |
 | ES3-43 | Hard | Practice | I shall return (a) / the book (b) / within a week. (c) / No error (d) |
-| ES3-44 | Hard | Practice | She is (a) / angry on me (b) / for coming late. (c) / No error (d) |
+| ES3-44 | Hard | Practice | She is angry on me (a) / for (b) / coming late. (c) / No error (d) |
 | ES3-45 | Hard | Class | The merchant (a) / deals with (b) / rice and pulses. (c) / No error (d) |
-| ES3-46 | Hard | Practice | He sat (a) / besides (b) / his father. (c) / No error (d) |
+| ES3-46 | Hard | Practice | He sat besides (a) / his father (b) / during the function. (c) / No error (d) |
 | ES3-47 | Hard | Practice | The manager (a) / emphasised on (b) / the need for discipline. (c) / No error (d) |
 | ES3-48 | Hard | Practice | She (a) / resembles to (b) / her mother. (c) / No error (d) |
 
@@ -328,7 +328,7 @@ Each sentence is divided into three parts, (a), (b) and (c). Find the part that 
 Correct sentence: He is a doctor in a government hospital.
 A singular noun that can be counted needs an article. A person's job takes "a" or "an".
 
-**ES3-02. Answer: (b)**
+**ES3-02. Answer: (a)**
 Correct sentence: She bought an umbrella from the shop.
 "Umbrella" begins with a vowel sound, so "an" is used.
 
@@ -344,8 +344,8 @@ There is only one sun. A thing that is the only one of its kind takes "the".
 Correct sentence: He is known as an honest man.
 The h in "honest" is silent, so the word begins with a vowel sound. "An" is used.
 
-**ES3-06. Answer: (b)**
-Correct sentence: We play football in the evening.
+**ES3-06. Answer: (c)**
+Correct sentence: Every evening we play football.
 No article is used before the names of games.
 
 **ES3-07. Answer: (d) No error**
@@ -367,7 +367,7 @@ Correct sentence: I went to bed at ten last night.
 Correct sentence: He came to the office by bus this morning.
 After "by", the means of travel takes no article: by bus, by train, by car.
 
-**ES3-12. Answer: (b)**
+**ES3-12. Answer: (a)**
 Correct sentence: He is a European by birth.
 "European" begins with the sound "yoo", a consonant sound. "A" is used.
 
@@ -375,7 +375,7 @@ Correct sentence: He is a European by birth.
 Correct sentence: The Ganga is the longest river in India.
 The names of rivers take "the".
 
-**ES3-14. Answer: (b)**
+**ES3-14. Answer: (a)**
 Correct sentence: She is the best student in our college.
 "Best" is a superlative, and a superlative takes "the".
 
@@ -394,8 +394,8 @@ Correct sentence: I have good news for you.
 Correct sentence: The more you read, the more you learn.
 In this pattern "the" is needed in both halves: the more ..., the more ...
 
-**ES3-19. Answer: (b)**
-Correct sentence: It is a unique opportunity.
+**ES3-19. Answer: (a)**
+Correct sentence: It is a unique opportunity for you.
 "Unique" begins with the sound "yoo", a consonant sound. "A" is used.
 
 **ES3-20. Answer: (a)**
@@ -414,8 +414,8 @@ Correct sentence: I have a few friends here, so I am never alone.
 Correct sentence: He is such a nice person that everyone likes him.
 With "such" and a singular noun that can be counted, "a" or "an" is needed: such a nice person.
 
-**ES3-24. Answer: (b)**
-Correct sentence: She plays the violin very well.
+**ES3-24. Answer: (c)**
+Correct sentence: My sister can play the violin very well.
 The name of a musical instrument takes "the" after "play".
 
 
@@ -425,7 +425,7 @@ The name of a musical instrument takes "the" after "play".
 Correct sentence: We discussed the plan in the meeting.
 "Discuss" takes no preposition. It is followed directly by the thing discussed.
 
-**ES3-26. Answer: (b)**
+**ES3-26. Answer: (a)**
 Correct sentence: He reached the station on time.
 "Reach" takes no preposition.
 
@@ -448,15 +448,15 @@ Correct sentence: Please listen to me carefully.
 Correct sentence: He entered the room without knocking.
 "Enter" takes no preposition when it means go into a place.
 
-**ES3-32. Answer: (b)**
-Correct sentence: She is married to a doctor.
+**ES3-32. Answer: (c)**
+Correct sentence: She is happily married to a doctor.
 The fixed pair is "married to".
 
 **ES3-33. Answer: (c)**
 Correct sentence: This pen is different from that one.
 The fixed pair is "different from".
 
-**ES3-34. Answer: (b)**
+**ES3-34. Answer: (c)**
 Correct sentence: Divide the money between the two brothers.
 "Between" is used for two. "Among" is used for more than two.
 
@@ -464,15 +464,15 @@ Correct sentence: Divide the money between the two brothers.
 Correct sentence: He has been absent since Monday.
 With "has been" and a starting point, "since" is used.
 
-**ES3-36. Answer: (b)**
-Correct sentence: I met him last Sunday at the temple.
+**ES3-36. Answer: (c)**
+Correct sentence: I met him at the temple last Sunday.
 No preposition is used before last, next, this or every with a time word.
 
 **ES3-37. Answer: (a)**
 Correct sentence: He ordered two cups of tea.
 "Order" takes no preposition.
 
-**ES3-38. Answer: (b)**
+**ES3-38. Answer: (a)**
 Correct sentence: He went abroad for higher studies.
 "Abroad" already means "to another country". No "to" is used before abroad, home, here or there.
 
@@ -487,14 +487,14 @@ The fixed pair is "confident of". The sentence is correct.
 Correct sentence: The teacher explained the lesson to us.
 "Explain" is followed by the thing explained. The person takes "to": explain something to someone.
 
-**ES3-42. Answer: (b)**
-Correct sentence: He was accused of theft.
+**ES3-42. Answer: (c)**
+Correct sentence: The clerk was accused of theft.
 The fixed pair is "accused of".
 
 **ES3-43. Answer: (d) No error**
 "Within a week" means before a week is over. The sentence is correct.
 
-**ES3-44. Answer: (b)**
+**ES3-44. Answer: (a)**
 Correct sentence: She is angry with me for coming late.
 A person is angry with someone, and angry at or about something.
 
@@ -502,8 +502,8 @@ A person is angry with someone, and angry at or about something.
 Correct sentence: The merchant deals in rice and pulses.
 "Deal in" means buy and sell goods. "Deal with" means handle a person or a matter.
 
-**ES3-46. Answer: (b)**
-Correct sentence: He sat beside his father.
+**ES3-46. Answer: (a)**
+Correct sentence: He sat beside his father during the function.
 "Beside" means next to. "Besides" means in addition to.
 
 **ES3-47. Answer: (b)**
