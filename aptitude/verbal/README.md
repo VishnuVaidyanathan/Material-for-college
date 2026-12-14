@@ -11,7 +11,7 @@ Each topic is one file. A topic is split into more files only when it is necessa
 | 2 | Idioms and phrases | `idioms-and-phrases/01-idioms-and-phrases.md` (done) |
 | 3 | One-word substitution | `one-word-substitution/01-one-word-substitution.md` (done) |
 | 4 | Spelling | `spelling/01-spelling.md` (done) |
-| 5 | Fill in the blanks | to do |
+| 5 | Fill in the blanks | `fill-in-the-blanks/01-fill-in-the-blanks.md` (done) |
 | 6 | Cloze test | to do |
 | 7 | Error spotting (4 files, because it carries the grammar rules) | 01 Subject and verb agreement (to do), 02 Tenses (to do), 03 Articles and prepositions (to do), 04 Pronouns, adjectives, adverbs and other errors (to do) |
 | 8 | Sentence correction | to do |
