@@ -19,5 +19,5 @@ Each topic is one file. A topic is split into more files only when it is necessa
 | 10 | Sentence completion | `sentence-completion/01-sentence-completion.md` (done) |
 | 11 | Active and passive voice | `active-and-passive-voice/01-active-and-passive-voice.md` (done) |
 | 12 | Direct and indirect speech | `direct-and-indirect-speech/01-direct-and-indirect-speech.md` (done) |
-| 13 | Reading comprehension | to do |
+| 13 | Reading comprehension | `reading-comprehension/01-reading-comprehension.md` (done) |
 | 14 | Verbal analogy | to do |
