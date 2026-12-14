@@ -1,0 +1,28 @@
+# Reasoning
+
+Class teaches the theory, the rules and a few questions.
+The rest of the questions are for self-practice.
+
+Each topic is one file. A topic is split into more files only when it is necessary.
+
+| No. | Topic | File |
+|---|---|---|
+| 1 | Number and letter series | `number-and-letter-series/01-number-and-letter-series.md` (done) |
+| 2 | Analogy | to do |
+| 3 | Odd one out | to do |
+| 4 | Coding and decoding | to do |
+| 5 | Blood relations | to do |
+| 6 | Directions | to do |
+| 7 | Ranking and order | to do |
+| 8 | Seating arrangement | to do |
+| 9 | Puzzles | to do |
+| 10 | Syllogism | to do |
+| 11 | Statements (assumptions, conclusions, arguments) | to do |
+| 12 | Data sufficiency | to do |
+| 13 | Clocks | to do |
+| 14 | Calendars | to do |
+| 15 | Cubes and dice | to do |
+| 16 | Venn diagrams | to do |
+| 17 | Input and output | to do |
+| 18 | Inequalities | to do |
+| 19 | Non-verbal (figures, mirror and water images, paper folding) | to do |

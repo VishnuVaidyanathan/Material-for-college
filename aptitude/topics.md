@@ -138,6 +138,8 @@ Each topic is a folder. Each subtopic is one file.
 
 ## Reasoning
 
+Each reasoning topic is one file. A topic is split into more files only when it is necessary.
+
 1. Number and letter series
 2. Analogy
 3. Odd one out
