@@ -24,5 +24,5 @@ Each topic is one file. A topic is split into more files only when it is necessa
 | 15 | Cubes and dice | `cubes-and-dice/01-cubes-and-dice.md` (done) |
 | 16 | Venn diagrams | `venn-diagrams/01-venn-diagrams.md` (done) |
 | 17 | Input and output | `input-and-output/01-input-and-output.md` (done) |
-| 18 | Inequalities | to do |
+| 18 | Inequalities | `inequalities/01-inequalities.md` (done) |
 | 19 | Non-verbal (figures, mirror and water images, paper folding) | to do |
