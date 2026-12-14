@@ -13,7 +13,7 @@ Each topic is one file. A topic is split into more files only when it is necessa
 | 4 | Coding and decoding | `coding-and-decoding/01-coding-and-decoding.md` (done) |
 | 5 | Blood relations | `blood-relations/01-blood-relations.md` (done) |
 | 6 | Directions | `directions/01-directions.md` (done) |
-| 7 | Ranking and order | to do |
+| 7 | Ranking and order | `ranking-and-order/01-ranking-and-order.md` (done) |
 | 8 | Seating arrangement | to do |
 | 9 | Puzzles | to do |
 | 10 | Syllogism | to do |
