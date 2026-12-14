@@ -19,7 +19,7 @@ Each topic is one file. A topic is split into more files only when it is necessa
 | 10 | Syllogism | `syllogism/01-syllogism.md` (done) |
 | 11 | Statements (assumptions, conclusions, arguments) | `statements/01-statements.md` (done) |
 | 12 | Data sufficiency | `data-sufficiency/01-data-sufficiency.md` (done) |
-| 13 | Clocks | to do |
+| 13 | Clocks | `clocks/01-clocks.md` (done) |
 | 14 | Calendars | to do |
 | 15 | Cubes and dice | to do |
 | 16 | Venn diagrams | to do |
