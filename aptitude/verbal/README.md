@@ -15,7 +15,7 @@ Each topic is one file. A topic is split into more files only when it is necessa
 | 6 | Cloze test | `cloze-test/01-cloze-test.md` (done) |
 | 7 | Error spotting (4 files, because it carries the grammar rules) | `error-spotting/01-subject-and-verb-agreement.md` (done), `error-spotting/02-tenses.md` (done), `error-spotting/03-articles-and-prepositions.md` (done), `error-spotting/04-pronouns-adjectives-adverbs-and-other-errors.md` (done) |
 | 8 | Sentence correction | `sentence-correction/01-sentence-correction.md` (done) |
-| 9 | Sentence rearrangement (para jumbles) | to do |
+| 9 | Sentence rearrangement (para jumbles) | `sentence-rearrangement/01-sentence-rearrangement.md` (done) |
 | 10 | Sentence completion | to do |
 | 11 | Active and passive voice | to do |
 | 12 | Direct and indirect speech | to do |
