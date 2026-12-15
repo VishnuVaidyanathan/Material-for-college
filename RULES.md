@@ -69,6 +69,16 @@ Soft skills are learnt by doing, so these files have a different shape. Each top
 
 Simple English and short sentences, as in the rest of the material. Every example is our own, with made-up names.
 
+## How the LSRW exercise files are written
+
+LSRW means Listening, Speaking, Reading and Writing. These are drill files, kept in `soft-skills/lsrw/`, one file for each skill.
+
+- Each file has 60 exercises in three levels: 20 Easy, 20 Medium, 20 Hard.
+- Each exercise has a code, such as LS-E01 (Listening, Easy, 1).
+- Listening and Reading exercises have questions with fixed answers.
+- Speaking and Writing exercises have a model answer and a short marking guide.
+- Every script, text and task is our own, with made-up names.
+
 ## Maths symbols and diagrams
 
 - Plain text is used where it reads fine (², ×, ÷, √).

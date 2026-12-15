@@ -22,3 +22,14 @@ Each topic is one file with six parts: rules, five examples, dos and don'ts, how
 | 16 | Leadership | to do |
 | 17 | Problem solving and decision making | to do |
 | 18 | Attitude, stress and work ethics | to do |
+
+## LSRW exercises
+
+Drill material for Listening, Speaking, Reading and Writing. Each file has 60 exercises: 20 Easy, 20 Medium and 20 Hard.
+
+| No. | Skill | File |
+|---|---|---|
+| 1 | Listening | `lsrw/01-listening-exercises.md` (done) |
+| 2 | Speaking | to do |
+| 3 | Reading | to do |
+| 4 | Writing | to do |

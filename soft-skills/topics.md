@@ -32,4 +32,8 @@ Each topic is one file. Every file has the same six parts: rules, five examples,
 17. Problem solving and decision making
 18. Attitude, stress and work ethics
 
+## LSRW exercises
+
+Drill files, apart from the 18 topics above: Listening, Speaking, Reading and Writing, each with 60 exercises in three levels.
+
 If a topic is missed, it is added later in the right group.
