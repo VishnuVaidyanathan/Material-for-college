@@ -9,7 +9,7 @@ Each topic is one file with six parts: rules, five examples, dos and don'ts, how
 | 3 | Time management | `time-management/01-time-management.md` (done) |
 | 4 | Grooming, etiquette and body language | `grooming-etiquette-and-body-language/01-grooming-etiquette-and-body-language.md` (done) |
 | 5 | Listening | `listening/01-listening.md` (done) |
-| 6 | Speaking English without fear | to do |
+| 6 | Speaking English without fear | `speaking-english-without-fear/01-speaking-english-without-fear.md` (done) |
 | 7 | Presentation and public speaking | to do |
 | 8 | Email and written communication | to do |
 | 9 | Telephone etiquette | to do |
