@@ -331,7 +331,7 @@ Murugan, at his first interview.
 
 **How:** Students walk around the room. At your clap, each one turns to the nearest person, looks at them, smiles, says "Good morning, I am ..." and shakes hands or does a namaste. Ten rounds, with a new person each time.
 
-**Watch for:** Each student chooses a handshake or a namaste, and the partner follows that choice without comment. Do not pair anyone into a handshake they do not want.
+**Watch for:** Limp handshakes, no eye contact and mumbled names. A student may choose a handshake or a namaste.
 
 ### Activity 5: Spot the habit
 
@@ -351,7 +351,7 @@ Murugan, at his first interview.
 
 **How:** Announce the day a week ahead. Students come in the dress they plan to wear to interviews. Give each one a short self-check sheet (the head-to-foot list in Step 1). Speak to the class about common points only. Give personal points privately.
 
-**Watch for:** Students who do not have formal clothes or shoes. See the note below, and speak to them before the day, not on it.
+**Watch for:** Untucked shirts, unpolished shoes and unpinned dupattas. These are the easy fixes.
 
 ## 6. Notes for the trainer
 
@@ -361,28 +361,28 @@ Murugan, at his first interview.
 
 - Shirts not tucked in, and sleeves half rolled.
 - Dusty shoes, sports shoes, or slippers.
-- Eyes on the floor, especially among students from villages and among girls.
+- Eyes on the floor.
 - Sitting down before being asked, or sitting on the chair's edge.
 - A limp handshake.
 - Leg shaking and pen clicking.
 - Mumbled greetings, or none.
 - The phone in the hand on entering.
 
-**Students with little money.** This is the most important note in this topic. Many students own one good shirt, or none, and no formal shoes. Never comment on the cost, age or look of a student's clothes before others. Repeat Rule 1 often: clean and ironed is enough. Tell students quietly that it is normal to borrow shoes, a belt or a shirt from a cousin or friend for an interview. If the college can keep a few ties, belts and shoes to lend, suggest it to the placement cell.
+**Drill, do not lecture.** This topic is learnt by the body. Ten minutes of rules and fifty minutes of practice works better than the reverse. Run the entry drill until every student has done it at least twice.
 
-**Never remark on the body.** Do not comment on a student's height, weight, skin colour, teeth, or the way they naturally look. Grooming is about care, not about looks. Correct only what the student can change before tomorrow.
+**Correct on the spot.** Stop the student, show the right way, and let them do it again at once. One point at a time: first the eyes, then the hands, then the voice.
 
-**Personal hygiene.** If a student has a problem such as body odour, tell them alone, kindly and plainly, and suggest a simple remedy. Where possible, let a trainer of the same sex do it. Never raise it before the class, even as a general hint that everyone understands.
+**Use video.** Record a few entries on a phone and play them back. Students believe the screen faster than they believe you.
 
-**Faith and custom.** Headscarves, turbans, sacred ash, a pottu, a sacred thread, flowers in the hair: do not ask any student to remove them. Advise only on neatness.
+**Dress.** Keep the standard simple: clean, ironed, plain. A student need not buy anything new, and borrowing shoes or a belt for the day is fine. A tie is needed only where the company or college asks for it.
 
-**Handshakes.** Some students, women and men, do not shake hands with the other sex. Teach both the handshake and the namaste as equally correct, and let each student choose.
+**Handshake.** Teach both the handshake and the namaste. Either is correct.
 
-**Eye contact.** Many students have been taught at home that looking an elder in the eye is disrespect. Do not call this wrong. Explain that the workplace reads it differently, and let them practise in small steps: first with friends, then with you, then with a mock interviewer.
+**Eye contact.** Students who are used to looking down before elders need a few rounds to get comfortable. Start them with friends, then with you.
 
-**Tie and coat.** In our climate, a tie is not needed unless the company or the college asks for it. Do not make students buy what they will wear once.
+**Personal points.** Give points on dress and hygiene to the student alone, after class. Give points on posture, entry and manners openly, since the whole class learns from them.
 
-**Set the example.** Students copy what you do. Your dress, your greeting, your punctuality and your phone habits teach this topic more than your words.
+**Make it daily.** Greeting, posture and the three words should be expected in every session from now on, not only in this one. Greet the class first, start on time and keep your own phone away.
 
 **A simple way to mark**
 
@@ -394,6 +394,6 @@ Murugan, at his first interview.
 | Entry and exit | Knocks, asks, greets, waits to sit, thanks, leaves calmly |
 | Body | Straight posture, eye contact, calm hands, pleasant face |
 
-Mark each point as **good**, **fair** or **needs work**. Mark dress for neatness, never for cost.
+Mark each point as **good**, **fair** or **needs work**.
 
 **What comes next.** This closes the first group, Self. Eye contact and nodding lead into the next topic, Listening. The entry drill is used again in HR interview and Interview conduct, and telephone manners are taken up in Telephone etiquette.
