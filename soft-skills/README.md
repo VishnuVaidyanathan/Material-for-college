@@ -5,7 +5,7 @@ Each topic is one file with six parts: rules, five examples, dos and don'ts, how
 | No. | Topic | File |
 |---|---|---|
 | 1 | Self-introduction | `self-introduction/01-self-introduction.md` (done) |
-| 2 | Knowing yourself and goal setting | to do |
+| 2 | Knowing yourself and goal setting | `knowing-yourself-and-goal-setting/01-knowing-yourself-and-goal-setting.md` (done) |
 | 3 | Time management | to do |
 | 4 | Grooming, etiquette and body language | to do |
 | 5 | Listening | to do |
