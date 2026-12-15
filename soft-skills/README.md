@@ -1,0 +1,24 @@
+# Soft Skills
+
+Each topic is one file with six parts: rules, five examples, dos and don'ts, how to practise, class activities, and notes for the trainer.
+
+| No. | Topic | File |
+|---|---|---|
+| 1 | Self-introduction | `self-introduction/01-self-introduction.md` (done) |
+| 2 | Knowing yourself and goal setting | to do |
+| 3 | Time management | to do |
+| 4 | Grooming, etiquette and body language | to do |
+| 5 | Listening | to do |
+| 6 | Speaking English without fear | to do |
+| 7 | Presentation and public speaking | to do |
+| 8 | Email and written communication | to do |
+| 9 | Telephone etiquette | to do |
+| 10 | Resume writing | to do |
+| 11 | Group discussion | to do |
+| 12 | HR interview | to do |
+| 13 | Interview conduct (in person and online) | to do |
+| 14 | LinkedIn and online profile | to do |
+| 15 | Teamwork | to do |
+| 16 | Leadership | to do |
+| 17 | Problem solving and decision making | to do |
+| 18 | Attitude, stress and work ethics | to do |

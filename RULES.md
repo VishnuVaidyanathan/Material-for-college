@@ -56,6 +56,19 @@ If a topic or subtopic is missed, it is added later in the right place.
 9. Every question is our own. We may read old papers to learn the type and level,
    but our question has its own numbers, names and story. Changing a few words is still copying.
 
+## How each soft skills topic file is written
+
+Soft skills are learnt by doing, so these files have a different shape. Each topic is one file, with the same six parts in the same order:
+
+1. Rules: the rule set for the topic
+2. Examples: five examples
+3. Dos and don'ts
+4. How to practise: what the student does alone
+5. Class activities: activities on the topic to be held in class
+6. Notes for the trainer
+
+Simple English and short sentences, as in the rest of the material. Every example is our own, with made-up names.
+
 ## Maths symbols and diagrams
 
 - Plain text is used where it reads fine (², ×, ÷, √).
@@ -67,6 +80,6 @@ If a topic or subtopic is missed, it is added later in the right place.
 
 1. Aptitude topics list with subtopics (see `aptitude/topics.md`)
 2. Material for each aptitude subtopic, one by one
-3. Soft skills topics list, then material
+3. Soft skills topics list (see `soft-skills/topics.md`), then material
 4. Technical, department by department
 5. Competitive exams
