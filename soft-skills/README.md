@@ -7,7 +7,7 @@ Each topic is one file with six parts: rules, five examples, dos and don'ts, how
 | 1 | Self-introduction | `self-introduction/01-self-introduction.md` (done) |
 | 2 | Knowing yourself and goal setting | `knowing-yourself-and-goal-setting/01-knowing-yourself-and-goal-setting.md` (done) |
 | 3 | Time management | `time-management/01-time-management.md` (done) |
-| 4 | Grooming, etiquette and body language | to do |
+| 4 | Grooming, etiquette and body language | `grooming-etiquette-and-body-language/01-grooming-etiquette-and-body-language.md` (done) |
 | 5 | Listening | to do |
 | 6 | Speaking English without fear | to do |
 | 7 | Presentation and public speaking | to do |
