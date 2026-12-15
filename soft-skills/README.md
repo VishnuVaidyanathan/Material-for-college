@@ -14,7 +14,7 @@ Each topic is one file with six parts: rules, five examples, dos and don'ts, how
 | 8 | Email and written communication | `email-and-written-communication/01-email-and-written-communication.md` (done) |
 | 9 | Telephone etiquette | `telephone-etiquette/01-telephone-etiquette.md` (done) |
 | 10 | Resume writing | `resume-writing/01-resume-writing.md` (done) |
-| 11 | Group discussion | to do |
+| 11 | Group discussion | `group-discussion/01-group-discussion.md` (done) |
 | 12 | HR interview | to do |
 | 13 | Interview conduct (in person and online) | to do |
 | 14 | LinkedIn and online profile | to do |
