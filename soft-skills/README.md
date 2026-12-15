@@ -32,4 +32,4 @@ Drill material for Listening, Speaking, Reading and Writing. Each file has 60 ex
 | 1 | Listening | `lsrw/01-listening-exercises.md` (done) |
 | 2 | Speaking | `lsrw/02-speaking-exercises.md` (done) |
 | 3 | Reading | `lsrw/03-reading-exercises.md` (done) |
-| 4 | Writing | to do |
+| 4 | Writing | `lsrw/04-writing-exercises.md` (done) |
