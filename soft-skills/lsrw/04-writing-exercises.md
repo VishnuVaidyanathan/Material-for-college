@@ -690,7 +690,7 @@ At the Easy level, mark only Task and Language, for 4 marks. A student who score
 
 > **Report on the blood donation camp held on 19 September**  
 > The NSS unit of our college, with the Government Hospital, held a blood donation camp on Friday, 19 September, from 9 a.m. to 1 p.m. in the college auditorium. The Principal opened the camp, and the NSS Programme Officer, Ms. Bhuvana, was in charge.  
-> A team of two doctors and four nurses from the hospital examined each donor. In all, 146 students and 9 staff members registered. Of these, 118 were found fit, and 118 units of blood were collected. Twenty-eight students could not donate because of low weight or a recent fever. Every donor was given juice, biscuits and a certificate.  
+> A team of two doctors and four nurses from the hospital examined each donor. In all, 146 students and 9 staff members registered. Of these, 118 were found fit, and 118 units of blood were collected. Thirty-seven people could not donate because of low weight or a recent fever. Every donor was given juice, biscuits and a certificate.  
 > Thirty NSS volunteers managed the registration, the waiting area and the refreshments. No one fell ill during the camp.  
 > We thank the hospital team and the management for their support. We suggest that the camp be held twice a year, and that a talk on diet be arranged a week earlier, so that more students are fit to donate.  
 > Submitted by: R. Keerthana, NSS Student Secretary  
@@ -1007,7 +1007,7 @@ At the Easy level, mark only Task and Language, for 4 marks. A student who score
 > 1. Erode branch order: 60 cartons to go on 13 May. The lorry is booked. Please confirm with the driver on the 12th (number in the file).  
 > 2. Sri Balaji Traders: their invoice has a mistake in the GST. I have asked for a corrected one. Do not pay until it comes.  
 > 3. Weekly sales figures: collect from the five branches every Friday and enter them in the shared sheet.  
-> **Where things are:** all files are in the shared folder "Stores 2025". The keys of the sample cupboard are in my top drawer.  
+> **Where things are:** all files are in the shared folder "Stores". The keys of the sample cupboard are in my top drawer.  
 > **Contacts:** for lorry matters, Mr. Anwar; for accounts, Mrs. Vimala.  
 > I will be back on 21 May. Please call me only if it is urgent; I may not have a network in my village.  
 
