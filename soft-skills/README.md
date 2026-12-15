@@ -10,7 +10,7 @@ Each topic is one file with six parts: rules, five examples, dos and don'ts, how
 | 4 | Grooming, etiquette and body language | `grooming-etiquette-and-body-language/01-grooming-etiquette-and-body-language.md` (done) |
 | 5 | Listening | `listening/01-listening.md` (done) |
 | 6 | Speaking English without fear | `speaking-english-without-fear/01-speaking-english-without-fear.md` (done) |
-| 7 | Presentation and public speaking | to do |
+| 7 | Presentation and public speaking | `presentation-and-public-speaking/01-presentation-and-public-speaking.md` (done) |
 | 8 | Email and written communication | to do |
 | 9 | Telephone etiquette | to do |
 | 10 | Resume writing | `resume-writing/01-resume-writing.md` (done) |
