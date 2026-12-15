@@ -12,7 +12,7 @@ Each topic is one file with six parts: rules, five examples, dos and don'ts, how
 | 6 | Speaking English without fear | `speaking-english-without-fear/01-speaking-english-without-fear.md` (done) |
 | 7 | Presentation and public speaking | `presentation-and-public-speaking/01-presentation-and-public-speaking.md` (done) |
 | 8 | Email and written communication | `email-and-written-communication/01-email-and-written-communication.md` (done) |
-| 9 | Telephone etiquette | to do |
+| 9 | Telephone etiquette | `telephone-etiquette/01-telephone-etiquette.md` (done) |
 | 10 | Resume writing | `resume-writing/01-resume-writing.md` (done) |
 | 11 | Group discussion | to do |
 | 12 | HR interview | to do |
