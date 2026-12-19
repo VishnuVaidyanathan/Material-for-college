@@ -19,7 +19,7 @@ Each topic is one file with six parts: rules, five examples, dos and don'ts, how
 | 13 | Interview conduct (in person and online) | `interview-conduct/01-interview-conduct.md` (done) |
 | 14 | LinkedIn and online profile | `linkedin-and-online-profile/01-linkedin-and-online-profile.md` (done) |
 | 15 | Teamwork | `teamwork/01-teamwork.md` (done) |
-| 16 | Leadership | to do |
+| 16 | Leadership | `leadership/01-leadership.md` (done) |
 | 17 | Problem solving and decision making | to do |
 | 18 | Attitude, stress and work ethics | to do |
 
