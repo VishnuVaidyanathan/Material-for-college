@@ -79,6 +79,15 @@ LSRW means Listening, Speaking, Reading and Writing. These are drill files, kept
 - Speaking and Writing exercises have a model answer and a short marking guide.
 - Every script, text and task is our own, with made-up names.
 
+## How each company training folder is written
+
+Kept in `company-papers/`, one folder for each company.
+
+- A pattern file, checked on the web, that says how sure each point is and lists its sources.
+- A training plan that maps the test to our own topics, day by day.
+- Model papers in the company's pattern. Every question is our own, with an answer key and worked solutions.
+- No timings are marked on the questions in our topic files. Timings appear only in the model papers and plans, because there they are part of the test.
+
 ## Maths symbols and diagrams
 
 - Plain text is used where it reads fine (², ×, ÷, √).
