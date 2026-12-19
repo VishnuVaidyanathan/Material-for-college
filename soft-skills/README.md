@@ -21,7 +21,7 @@ Each topic is one file with six parts: rules, five examples, dos and don'ts, how
 | 15 | Teamwork | `teamwork/01-teamwork.md` (done) |
 | 16 | Leadership | `leadership/01-leadership.md` (done) |
 | 17 | Problem solving and decision making | `problem-solving-and-decision-making/01-problem-solving-and-decision-making.md` (done) |
-| 18 | Attitude, stress and work ethics | to do |
+| 18 | Attitude, stress and work ethics | `attitude-stress-and-work-ethics/01-attitude-stress-and-work-ethics.md` (done) |
 
 ## LSRW exercises
 
